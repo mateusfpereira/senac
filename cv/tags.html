@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- <head> contém metadados do documento -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplos de Todas as Tags HTML</title>
+</head>
+<body>
+
+  <h1>Exemplos de Todas as Tags HTML</h1>
+  <p>Este documento contém exemplos práticos e explicações resumidas de praticamente todas as tags HTML5.</p>
+
+  <!-- ======================================== -->
+  <section id="estrutura">
+    <h2>1. Estrutura básica</h2>
+    <!-- Define a estrutura principal do HTML -->
+    <header>Conteúdo do cabeçalho da página (ex: logo, menu)</header>
+    <main>Conteúdo principal do documento</main>
+    <footer>Rodapé do site</footer>
+    <nav>Menu de navegação</nav>
+    <section>Seção de conteúdo</section>
+    <article>Artigo independente</article>
+    <aside>Conteúdo lateral (ex: barra lateral)</aside>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="texto">
+    <h2>2. Tags de texto e formatação</h2>
+    <p>Um parágrafo é definido com <code>&lt;p&gt;</code>.</p>
+    <b>Texto em negrito (não semântico)</b><br>
+    <strong>Texto forte (semântico)</strong><br>
+    <i>Texto em itálico (não semântico)</i><br>
+    <em>Texto enfatizado (semântico)</em><br>
+    <mark>Texto destacado</mark><br>
+    <small>Texto menor</small><br>
+    <del>Texto deletado</del><br>
+    <ins>Texto inserido</ins><br>
+    <sub>Texto subscrito</sub><br>
+    <sup>Texto sobrescrito</sup><br>
+    <u>Texto sublinhado</u><br>
+    <abbr title="HyperText Markup Language">HTML</abbr> <!-- Abreviação -->
+    <blockquote cite="https://www.w3.org/">Citação longa</blockquote>
+    <q>Citação curta</q>
+    <cite>Nome da fonte ou autor</cite>
+    <code>Exemplo de código</code>
+    <pre>Texto pré-formatado</pre>
+    <kbd>Entrada do teclado</kbd>
+    <samp>Saída de programa</samp>
+    <var>Variável x</var>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="listas">
+    <h2>3. Listas</h2>
+    <ul>
+      <li>Item de lista não ordenada</li>
+    </ul>
+    <ol>
+      <li>Item de lista ordenada</li>
+    </ol>
+    <dl>
+      <dt>Termo</dt>
+      <dd>Definição do termo</dd>
+    </dl>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="links">
+    <h2>4. Links e âncoras</h2>
+    <a href="https://developer.mozilla.org" target="_blank">Link para MDN</a><br>
+    <a href="#estrutura">Ir para seção Estrutura</a>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="imagens">
+    <h2>5. Imagens e figuras</h2>
+    <img src="https://via.placeholder.com/100" alt="Imagem de exemplo">
+    <figure>
+      <img src="https://via.placeholder.com/150" alt="Figura de exemplo">
+      <figcaption>Legenda da figura</figcaption>
+    </figure>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="multimidia">
+    <h2>6. Mídia</h2>
+    <audio controls>
+      <source src="exemplo.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio.
+    </audio>
+    <video controls width="200">
+      <source src="exemplo.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo.
+    </video>
+    <canvas width="100" height="50">Seu navegador não suporta canvas.</canvas>
+    <svg width="100" height="50">
+      <circle cx="25" cy="25" r="20" fill="blue" />
+    </svg>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="tabelas">
+    <h2>7. Tabelas</h2>
+    <table border="1">
+      <caption>Tabela de exemplo</caption>
+      <thead>
+        <tr><th>Nome</th><th>Idade</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Ana</td><td>25</td></tr>
+        <tr><td>Bruno</td><td>30</td></tr>
+      </tbody>
+      <tfoot>
+        <tr><td colspan="2">Rodapé da tabela</td></tr>
+      </tfoot>
+    </table>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="formularios">
+    <h2>8. Formulários</h2>
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome"><br>
+
+      <input type="password" placeholder="Senha"><br>
+      <input type="email" placeholder="Email"><br>
+      <input type="number" min="1" max="10"><br>
+      <input type="checkbox" checked> Aceito os termos<br>
+      <input type="radio" name="opcao" checked> Opção 1
+      <input type="radio" name="opcao"> Opção 2<br>
+      <select>
+        <option>Item 1</option>
+        <option>Item 2</option>
+      </select><br>
+      <textarea rows="3" cols="20">Texto aqui...</textarea><br>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="semanticas">
+    <h2>9. Tags semânticas e de estrutura</h2>
+    <time datetime="2025-11-03">3 de novembro de 2025</time><br>
+    <address>Rua Exemplo, 123 - São Paulo</address><br>
+    <details>
+      <summary>Mais informações</summary>
+      <p>Conteúdo oculto exibido ao clicar.</p>
+    </details>
+    <progress value="70" max="100">70%</progress><br>
+    <meter value="0.7">70%</meter>
+    <output>Resultado</output>
+    <data value="12345">ID do produto</data>
+  </section>
+
+  <!-- ======================================== -->
+  <section id="scripts">
+    <h2>10. Scripts e metadados</h2>
+    <script>
+      // Código JavaScript simples
+      console.log("Script executado!");
+    </script>
+    <noscript>Mensagem caso o JavaScript esteja desativado</noscript>
+    <template>
+      <p>Modelo oculto que pode ser clonado via JavaScript.</p>
+    </template>
+  </section>
+
+</body>
+</html>
